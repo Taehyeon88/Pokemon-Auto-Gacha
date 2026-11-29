@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 357,
-  "updatedAt": "2026-11-28T20:44:57.831Z",
+  "totalPulls": 358,
+  "updatedAt": "2026-11-29T01:41:37.504Z",
   "lastPull": {
-    "id": 338,
-    "name": "solrock",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/338.png",
+    "id": 524,
+    "name": "roggenrola",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png",
     "types": [
-      "rock",
-      "psychic"
+      "rock"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-11-28T20:44:57.831Z"
+    "totalStats": 280,
+    "grade": "N",
+    "pulledAt": "2026-11-29T01:41:37.504Z"
   },
   "pulls": [
+    {
+      "id": 524,
+      "name": "roggenrola",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 280,
+      "grade": "N",
+      "pulledAt": "2026-11-29T01:41:37.504Z"
+    },
     {
       "id": 338,
       "name": "solrock",
@@ -115,17 +125,6 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-11-26T03:12:31.890Z"
-    },
-    {
-      "id": 100,
-      "name": "voltorb",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/100.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-11-25T20:41:28.850Z"
     }
   ],
   "pokemon": {
@@ -2606,6 +2605,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-29T12:40:00.114Z",
       "lastPulledAt": "2026-09-29T12:40:00.114Z"
+    },
+    "524": {
+      "id": 524,
+      "name": "roggenrola",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/524.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 280,
+      "grade": "N",
+      "pulledAt": "2026-11-29T01:41:37.504Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T01:41:37.504Z",
+      "lastPulledAt": "2026-11-29T01:41:37.504Z"
     },
     "525": {
       "id": 525,
