@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 359,
-  "updatedAt": "2026-11-29T09:29:43.385Z",
+  "totalPulls": 360,
+  "updatedAt": "2026-11-29T18:11:57.586Z",
   "lastPull": {
-    "id": 507,
-    "name": "herdier",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
+    "id": 1019,
+    "name": "hydrapple",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
     "types": [
-      "normal"
+      "grass",
+      "dragon"
     ],
-    "totalStats": 370,
-    "grade": "N",
-    "pulledAt": "2026-11-29T09:29:43.385Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T18:11:57.586Z"
   },
   "pulls": [
+    {
+      "id": 1019,
+      "name": "hydrapple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T18:11:57.586Z"
+    },
     {
       "id": 507,
       "name": "herdier",
@@ -114,17 +127,6 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-11-26T21:59:24.504Z"
-    },
-    {
-      "id": 739,
-      "name": "crabrawler",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/739.png",
-      "types": [
-        "fighting"
-      ],
-      "totalStats": 338,
-      "grade": "N",
-      "pulledAt": "2026-11-26T12:50:08.856Z"
     }
   ],
   "pokemon": {
@@ -4815,10 +4817,10 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-09-16T20:13:22.468Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T20:13:22.468Z",
-      "lastPulledAt": "2026-09-16T20:13:22.468Z"
+      "lastPulledAt": "2026-11-29T18:11:57.586Z"
     },
     "1022": {
       "id": 1022,
