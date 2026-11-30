@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 361,
-  "updatedAt": "2026-11-30T00:26:03.427Z",
+  "totalPulls": 362,
+  "updatedAt": "2026-11-30T08:52:09.866Z",
   "lastPull": {
-    "id": 811,
-    "name": "thwackey",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
+    "id": 390,
+    "name": "chimchar",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
     "types": [
-      "grass"
+      "fire"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-11-30T00:26:03.427Z"
+    "totalStats": 309,
+    "grade": "N",
+    "pulledAt": "2026-11-30T08:52:09.866Z"
   },
   "pulls": [
+    {
+      "id": 390,
+      "name": "chimchar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-11-30T08:52:09.866Z"
+    },
     {
       "id": 811,
       "name": "thwackey",
@@ -115,17 +126,6 @@
       "totalStats": 255,
       "grade": "N",
       "pulledAt": "2026-11-27T13:46:28.061Z"
-    },
-    {
-      "id": 64,
-      "name": "kadabra",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/64.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 400,
-      "grade": "R",
-      "pulledAt": "2026-11-27T04:04:06.325Z"
     }
   ],
   "pokemon": {
@@ -2004,6 +2004,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T03:58:24.165Z",
       "lastPulledAt": "2026-10-28T13:35:23.962Z"
+    },
+    "390": {
+      "id": 390,
+      "name": "chimchar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 309,
+      "grade": "N",
+      "pulledAt": "2026-11-30T08:52:09.866Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T08:52:09.866Z",
+      "lastPulledAt": "2026-11-30T08:52:09.866Z"
     },
     "391": {
       "id": 391,
