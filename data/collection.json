@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 362,
-  "updatedAt": "2026-11-30T08:52:09.866Z",
+  "totalPulls": 363,
+  "updatedAt": "2026-11-30T21:59:11.440Z",
   "lastPull": {
-    "id": 390,
-    "name": "chimchar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png",
+    "id": 906,
+    "name": "sprigatito",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
     "types": [
-      "fire"
+      "grass"
     ],
-    "totalStats": 309,
+    "totalStats": 310,
     "grade": "N",
-    "pulledAt": "2026-11-30T08:52:09.866Z"
+    "pulledAt": "2026-11-30T21:59:11.440Z"
   },
   "pulls": [
+    {
+      "id": 906,
+      "name": "sprigatito",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-11-30T21:59:11.440Z"
+    },
     {
       "id": 390,
       "name": "chimchar",
@@ -115,17 +126,6 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-11-27T22:22:47.497Z"
-    },
-    {
-      "id": 955,
-      "name": "flittle",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 255,
-      "grade": "N",
-      "pulledAt": "2026-11-27T13:46:28.061Z"
     }
   ],
   "pokemon": {
@@ -4377,6 +4377,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-02T08:22:46.993Z",
       "lastPulledAt": "2026-11-02T08:22:46.993Z"
+    },
+    "906": {
+      "id": 906,
+      "name": "sprigatito",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 310,
+      "grade": "N",
+      "pulledAt": "2026-11-30T21:59:11.440Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T21:59:11.440Z",
+      "lastPulledAt": "2026-11-30T21:59:11.440Z"
     },
     "925": {
       "id": 925,
