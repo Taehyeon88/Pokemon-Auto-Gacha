@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 360,
-  "updatedAt": "2026-11-29T18:11:57.586Z",
+  "totalPulls": 361,
+  "updatedAt": "2026-11-30T00:26:03.427Z",
   "lastPull": {
-    "id": 1019,
-    "name": "hydrapple",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+    "id": 811,
+    "name": "thwackey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
     "types": [
-      "grass",
-      "dragon"
+      "grass"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-11-29T18:11:57.586Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2026-11-30T00:26:03.427Z"
   },
   "pulls": [
+    {
+      "id": 811,
+      "name": "thwackey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-11-30T00:26:03.427Z"
+    },
     {
       "id": 1019,
       "name": "hydrapple",
@@ -116,17 +126,6 @@
       "totalStats": 400,
       "grade": "R",
       "pulledAt": "2026-11-27T04:04:06.325Z"
-    },
-    {
-      "id": 863,
-      "name": "perrserker",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/863.png",
-      "types": [
-        "steel"
-      ],
-      "totalStats": 440,
-      "grade": "R",
-      "pulledAt": "2026-11-26T21:59:24.504Z"
     }
   ],
   "pokemon": {
@@ -3944,6 +3943,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T06:27:01.335Z",
       "lastPulledAt": "2026-10-17T20:25:50.760Z"
+    },
+    "811": {
+      "id": 811,
+      "name": "thwackey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-11-30T00:26:03.427Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-30T00:26:03.427Z",
+      "lastPulledAt": "2026-11-30T00:26:03.427Z"
     },
     "815": {
       "id": 815,
