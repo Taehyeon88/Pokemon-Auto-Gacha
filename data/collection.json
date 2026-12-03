@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 365,
-  "updatedAt": "2026-12-02T08:15:31.226Z",
+  "totalPulls": 366,
+  "updatedAt": "2026-12-03T10:20:45.383Z",
   "lastPull": {
-    "id": 307,
-    "name": "meditite",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/307.png",
+    "id": 578,
+    "name": "duosion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
     "types": [
-      "fighting",
       "psychic"
     ],
-    "totalStats": 280,
+    "totalStats": 370,
     "grade": "N",
-    "pulledAt": "2026-12-02T08:15:31.226Z"
+    "pulledAt": "2026-12-03T10:20:45.383Z"
   },
   "pulls": [
+    {
+      "id": 578,
+      "name": "duosion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 370,
+      "grade": "N",
+      "pulledAt": "2026-12-03T10:20:45.383Z"
+    },
     {
       "id": 307,
       "name": "meditite",
@@ -117,17 +127,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-11-28T20:44:57.831Z"
-    },
-    {
-      "id": 433,
-      "name": "chingling",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 285,
-      "grade": "N",
-      "pulledAt": "2026-11-28T12:54:30.079Z"
     }
   ],
   "pokemon": {
@@ -2912,10 +2911,10 @@
       "totalStats": 370,
       "grade": "N",
       "pulledAt": "2026-09-28T00:45:38.115Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T00:45:38.115Z",
-      "lastPulledAt": "2026-09-28T13:21:32.532Z"
+      "lastPulledAt": "2026-12-03T10:20:45.383Z"
     },
     "579": {
       "id": 579,
