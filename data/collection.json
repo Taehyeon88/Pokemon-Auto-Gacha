@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-12-04T16:03:15.071Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-12-04T23:10:45.444Z",
   "lastPull": {
-    "id": 516,
-    "name": "simipour",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+    "id": 589,
+    "name": "escavalier",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
     "types": [
-      "water"
+      "bug",
+      "steel"
     ],
-    "totalStats": 498,
+    "totalStats": 495,
     "grade": "R",
-    "pulledAt": "2026-12-04T16:03:15.071Z"
+    "pulledAt": "2026-12-04T23:10:45.444Z"
   },
   "pulls": [
+    {
+      "id": 589,
+      "name": "escavalier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-04T23:10:45.444Z"
+    },
     {
       "id": 516,
       "name": "simipour",
@@ -115,17 +128,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-11-29T18:11:57.586Z"
-    },
-    {
-      "id": 507,
-      "name": "herdier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/507.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 370,
-      "grade": "N",
-      "pulledAt": "2026-11-29T09:29:43.385Z"
     }
   ],
   "pokemon": {
@@ -2959,6 +2961,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T10:53:03.656Z",
       "lastPulledAt": "2026-10-23T15:26:40.172Z"
+    },
+    "589": {
+      "id": 589,
+      "name": "escavalier",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "totalStats": 495,
+      "grade": "R",
+      "pulledAt": "2026-12-04T23:10:45.444Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T23:10:45.444Z",
+      "lastPulledAt": "2026-12-04T23:10:45.444Z"
     },
     "594": {
       "id": 594,
