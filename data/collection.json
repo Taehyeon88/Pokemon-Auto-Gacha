@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 370,
-  "updatedAt": "2026-12-05T04:27:37.690Z",
+  "totalPulls": 371,
+  "updatedAt": "2026-12-05T13:39:01.823Z",
   "lastPull": {
-    "id": 9,
-    "name": "blastoise",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "id": 499,
+    "name": "pignite",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
     "types": [
-      "water"
+      "fire",
+      "fighting"
     ],
-    "totalStats": 530,
-    "grade": "SR",
-    "pulledAt": "2026-12-05T04:27:37.690Z"
+    "totalStats": 418,
+    "grade": "R",
+    "pulledAt": "2026-12-05T13:39:01.823Z"
   },
   "pulls": [
+    {
+      "id": 499,
+      "name": "pignite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 418,
+      "grade": "R",
+      "pulledAt": "2026-12-05T13:39:01.823Z"
+    },
     {
       "id": 9,
       "name": "blastoise",
@@ -115,17 +128,6 @@
       "totalStats": 309,
       "grade": "N",
       "pulledAt": "2026-11-30T08:52:09.866Z"
-    },
-    {
-      "id": 811,
-      "name": "thwackey",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-11-30T00:26:03.427Z"
     }
   ],
   "pokemon": {
@@ -2527,10 +2529,10 @@
       "totalStats": 418,
       "grade": "R",
       "pulledAt": "2026-10-15T16:23:01.035Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T16:23:01.035Z",
-      "lastPulledAt": "2026-10-15T16:23:01.035Z"
+      "lastPulledAt": "2026-12-05T13:39:01.823Z"
     },
     "500": {
       "id": 500,
