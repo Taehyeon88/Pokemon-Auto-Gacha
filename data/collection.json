@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 372,
-  "updatedAt": "2026-12-05T21:30:14.078Z",
+  "totalPulls": 373,
+  "updatedAt": "2026-12-06T02:43:26.702Z",
   "lastPull": {
-    "id": 180,
-    "name": "flaaffy",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/180.png",
+    "id": 167,
+    "name": "spinarak",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
     "types": [
-      "electric"
+      "bug",
+      "poison"
     ],
-    "totalStats": 365,
+    "totalStats": 250,
     "grade": "N",
-    "pulledAt": "2026-12-05T21:30:14.078Z"
+    "pulledAt": "2026-12-06T02:43:26.702Z"
   },
   "pulls": [
+    {
+      "id": 167,
+      "name": "spinarak",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-06T02:43:26.702Z"
+    },
     {
       "id": 180,
       "name": "flaaffy",
@@ -116,17 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-01T10:39:10.469Z"
-    },
-    {
-      "id": 906,
-      "name": "sprigatito",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-11-30T21:59:11.440Z"
     }
   ],
   "pokemon": {
@@ -1070,6 +1072,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-21T05:25:57.329Z",
       "lastPulledAt": "2026-09-21T05:25:57.329Z"
+    },
+    "167": {
+      "id": 167,
+      "name": "spinarak",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/167.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 250,
+      "grade": "N",
+      "pulledAt": "2026-12-06T02:43:26.702Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-06T02:43:26.702Z",
+      "lastPulledAt": "2026-12-06T02:43:26.702Z"
     },
     "174": {
       "id": 174,
