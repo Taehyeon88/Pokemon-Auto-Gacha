@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 377,
-  "updatedAt": "2026-12-07T09:54:57.971Z",
+  "totalPulls": 378,
+  "updatedAt": "2026-12-07T23:37:07.448Z",
   "lastPull": {
-    "id": 626,
-    "name": "bouffalant",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png",
+    "id": 1019,
+    "name": "hydrapple",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
     "types": [
-      "normal"
+      "grass",
+      "dragon"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-07T09:54:57.971Z"
+    "totalStats": 540,
+    "grade": "SR",
+    "pulledAt": "2026-12-07T23:37:07.448Z"
   },
   "pulls": [
+    {
+      "id": 1019,
+      "name": "hydrapple",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+      "types": [
+        "grass",
+        "dragon"
+      ],
+      "totalStats": 540,
+      "grade": "SR",
+      "pulledAt": "2026-12-07T23:37:07.448Z"
+    },
     {
       "id": 626,
       "name": "bouffalant",
@@ -118,17 +131,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-04T23:10:45.444Z"
-    },
-    {
-      "id": 516,
-      "name": "simipour",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 498,
-      "grade": "R",
-      "pulledAt": "2026-12-04T16:03:15.071Z"
     }
   ],
   "pokemon": {
@@ -5004,10 +5006,10 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-09-16T20:13:22.468Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T20:13:22.468Z",
-      "lastPulledAt": "2026-11-29T18:11:57.586Z"
+      "lastPulledAt": "2026-12-07T23:37:07.448Z"
     },
     "1022": {
       "id": 1022,
