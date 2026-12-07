@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-06T19:07:26.988Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-07T01:10:19.150Z",
   "lastPull": {
-    "id": 648,
-    "name": "meloetta-aria",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png",
+    "id": 544,
+    "name": "whirlipede",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png",
     "types": [
-      "normal",
-      "psychic"
+      "bug",
+      "poison"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-06T19:07:26.988Z"
+    "totalStats": 360,
+    "grade": "N",
+    "pulledAt": "2026-12-07T01:10:19.150Z"
   },
   "pulls": [
+    {
+      "id": 544,
+      "name": "whirlipede",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/544.png",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-07T01:10:19.150Z"
+    },
     {
       "id": 648,
       "name": "meloetta-aria",
@@ -118,17 +130,6 @@
       "totalStats": 308,
       "grade": "N",
       "pulledAt": "2026-12-04T07:12:14.826Z"
-    },
-    {
-      "id": 578,
-      "name": "duosion",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
-      "types": [
-        "psychic"
-      ],
-      "totalStats": 370,
-      "grade": "N",
-      "pulledAt": "2026-12-03T10:20:45.383Z"
     }
   ],
   "pokemon": {
@@ -2852,10 +2853,10 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-10-09T21:02:13.308Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T21:02:13.308Z",
-      "lastPulledAt": "2026-10-09T21:02:13.308Z"
+      "lastPulledAt": "2026-12-07T01:10:19.150Z"
     },
     "548": {
       "id": 548,
