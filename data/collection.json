@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 378,
-  "updatedAt": "2026-12-07T23:37:07.448Z",
+  "totalPulls": 379,
+  "updatedAt": "2026-12-08T08:34:25.145Z",
   "lastPull": {
-    "id": 1019,
-    "name": "hydrapple",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+    "id": 752,
+    "name": "araquanid",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
     "types": [
-      "grass",
-      "dragon"
+      "water",
+      "bug"
     ],
-    "totalStats": 540,
-    "grade": "SR",
-    "pulledAt": "2026-12-07T23:37:07.448Z"
+    "totalStats": 454,
+    "grade": "R",
+    "pulledAt": "2026-12-08T08:34:25.145Z"
   },
   "pulls": [
+    {
+      "id": 752,
+      "name": "araquanid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-08T08:34:25.145Z"
+    },
     {
       "id": 1019,
       "name": "hydrapple",
@@ -119,18 +131,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-05T04:27:37.690Z"
-    },
-    {
-      "id": 589,
-      "name": "escavalier",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/589.png",
-      "types": [
-        "bug",
-        "steel"
-      ],
-      "totalStats": 495,
-      "grade": "R",
-      "pulledAt": "2026-12-04T23:10:45.444Z"
     }
   ],
   "pokemon": {
@@ -3865,6 +3865,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-16T01:06:50.484Z",
       "lastPulledAt": "2026-11-16T01:06:50.484Z"
+    },
+    "752": {
+      "id": 752,
+      "name": "araquanid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+      "types": [
+        "water",
+        "bug"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-08T08:34:25.145Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T08:34:25.145Z",
+      "lastPulledAt": "2026-12-08T08:34:25.145Z"
     },
     "755": {
       "id": 755,
