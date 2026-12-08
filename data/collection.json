@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 379,
-  "updatedAt": "2026-12-08T08:34:25.145Z",
+  "totalPulls": 380,
+  "updatedAt": "2026-12-08T20:50:07.234Z",
   "lastPull": {
-    "id": 752,
-    "name": "araquanid",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
+    "id": 216,
+    "name": "teddiursa",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
     "types": [
-      "water",
-      "bug"
+      "normal"
     ],
-    "totalStats": 454,
-    "grade": "R",
-    "pulledAt": "2026-12-08T08:34:25.145Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-08T20:50:07.234Z"
   },
   "pulls": [
+    {
+      "id": 216,
+      "name": "teddiursa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-08T20:50:07.234Z"
+    },
     {
       "id": 752,
       "name": "araquanid",
@@ -120,17 +130,6 @@
       "totalStats": 418,
       "grade": "R",
       "pulledAt": "2026-12-05T13:39:01.823Z"
-    },
-    {
-      "id": 9,
-      "name": "blastoise",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 530,
-      "grade": "SR",
-      "pulledAt": "2026-12-05T04:27:37.690Z"
     }
   ],
   "pokemon": {
@@ -1278,6 +1277,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-09T02:17:42.297Z",
       "lastPulledAt": "2026-10-09T02:17:42.297Z"
+    },
+    "216": {
+      "id": 216,
+      "name": "teddiursa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-08T20:50:07.234Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T20:50:07.234Z",
+      "lastPulledAt": "2026-12-08T20:50:07.234Z"
     },
     "219": {
       "id": 219,
