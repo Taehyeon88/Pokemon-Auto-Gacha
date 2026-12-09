@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-08T20:50:07.234Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-09T05:10:32.677Z",
   "lastPull": {
-    "id": 216,
-    "name": "teddiursa",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/216.png",
+    "id": 588,
+    "name": "karrablast",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png",
     "types": [
-      "normal"
+      "bug"
     ],
-    "totalStats": 330,
+    "totalStats": 315,
     "grade": "N",
-    "pulledAt": "2026-12-08T20:50:07.234Z"
+    "pulledAt": "2026-12-09T05:10:32.677Z"
   },
   "pulls": [
+    {
+      "id": 588,
+      "name": "karrablast",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/588.png",
+      "types": [
+        "bug"
+      ],
+      "totalStats": 315,
+      "grade": "N",
+      "pulledAt": "2026-12-09T05:10:32.677Z"
+    },
     {
       "id": 216,
       "name": "teddiursa",
@@ -118,18 +129,6 @@
       "totalStats": 365,
       "grade": "N",
       "pulledAt": "2026-12-05T21:30:14.078Z"
-    },
-    {
-      "id": 499,
-      "name": "pignite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/499.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 418,
-      "grade": "R",
-      "pulledAt": "2026-12-05T13:39:01.823Z"
     }
   ],
   "pokemon": {
@@ -3036,10 +3035,10 @@
       "totalStats": 315,
       "grade": "N",
       "pulledAt": "2026-10-11T10:53:03.656Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T10:53:03.656Z",
-      "lastPulledAt": "2026-10-23T15:26:40.172Z"
+      "lastPulledAt": "2026-12-09T05:10:32.677Z"
     },
     "589": {
       "id": 589,
