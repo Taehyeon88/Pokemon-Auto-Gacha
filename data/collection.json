@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 384,
-  "updatedAt": "2026-12-11T01:39:13.895Z",
+  "totalPulls": 385,
+  "updatedAt": "2026-12-11T17:08:50.048Z",
   "lastPull": {
-    "id": 757,
-    "name": "salandit",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/757.png",
+    "id": 796,
+    "name": "xurkitree",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
     "types": [
-      "poison",
-      "fire"
+      "electric"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-11T01:39:13.895Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-11T17:08:50.048Z"
   },
   "pulls": [
+    {
+      "id": 796,
+      "name": "xurkitree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-11T17:08:50.048Z"
+    },
     {
       "id": 757,
       "name": "salandit",
@@ -118,18 +128,6 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-12-07T01:10:19.150Z"
-    },
-    {
-      "id": 648,
-      "name": "meloetta-aria",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/648.png",
-      "types": [
-        "normal",
-        "psychic"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-06T19:07:26.988Z"
     }
   ],
   "pokemon": {
@@ -4148,6 +4146,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T20:42:26.022Z",
       "lastPulledAt": "2026-10-10T20:42:26.022Z"
+    },
+    "796": {
+      "id": 796,
+      "name": "xurkitree",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/796.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-11T17:08:50.048Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-11T17:08:50.048Z",
+      "lastPulledAt": "2026-12-11T17:08:50.048Z"
     },
     "798": {
       "id": 798,
