@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-12T08:44:31.204Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-13T00:37:53.621Z",
   "lastPull": {
-    "id": 930,
-    "name": "arboliva",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/930.png",
+    "id": 1004,
+    "name": "chi-yu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png",
     "types": [
-      "grass",
-      "normal"
+      "dark",
+      "fire"
     ],
-    "totalStats": 510,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-12-12T08:44:31.204Z"
+    "pulledAt": "2026-12-13T00:37:53.621Z"
   },
   "pulls": [
+    {
+      "id": 1004,
+      "name": "chi-yu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png",
+      "types": [
+        "dark",
+        "fire"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T00:37:53.621Z"
+    },
     {
       "id": 930,
       "name": "arboliva",
@@ -118,17 +130,6 @@
       "totalStats": 540,
       "grade": "SR",
       "pulledAt": "2026-12-07T23:37:07.448Z"
-    },
-    {
-      "id": 626,
-      "name": "bouffalant",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/626.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-07T09:54:57.971Z"
     }
   ],
   "pokemon": {
@@ -4985,10 +4986,10 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-10-31T13:51:22.795Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T13:51:22.795Z",
-      "lastPulledAt": "2026-10-31T13:51:22.795Z"
+      "lastPulledAt": "2026-12-13T00:37:53.621Z"
     },
     "1008": {
       "id": 1008,
