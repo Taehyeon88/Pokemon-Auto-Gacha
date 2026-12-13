@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 387,
-  "updatedAt": "2026-12-13T00:37:53.621Z",
+  "totalPulls": 388,
+  "updatedAt": "2026-12-13T13:53:38.038Z",
   "lastPull": {
-    "id": 1004,
-    "name": "chi-yu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png",
+    "id": 219,
+    "name": "magcargo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
     "types": [
-      "dark",
-      "fire"
+      "fire",
+      "rock"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-13T00:37:53.621Z"
+    "totalStats": 430,
+    "grade": "R",
+    "pulledAt": "2026-12-13T13:53:38.038Z"
   },
   "pulls": [
+    {
+      "id": 219,
+      "name": "magcargo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
+      "types": [
+        "fire",
+        "rock"
+      ],
+      "totalStats": 430,
+      "grade": "R",
+      "pulledAt": "2026-12-13T13:53:38.038Z"
+    },
     {
       "id": 1004,
       "name": "chi-yu",
@@ -118,18 +130,6 @@
       "totalStats": 454,
       "grade": "R",
       "pulledAt": "2026-12-08T08:34:25.145Z"
-    },
-    {
-      "id": 1019,
-      "name": "hydrapple",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
-      "types": [
-        "grass",
-        "dragon"
-      ],
-      "totalStats": 540,
-      "grade": "SR",
-      "pulledAt": "2026-12-07T23:37:07.448Z"
     }
   ],
   "pokemon": {
@@ -1304,10 +1304,10 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-10-17T17:57:59.550Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T17:57:59.550Z",
-      "lastPulledAt": "2026-10-17T17:57:59.550Z"
+      "lastPulledAt": "2026-12-13T13:53:38.038Z"
     },
     "220": {
       "id": 220,
