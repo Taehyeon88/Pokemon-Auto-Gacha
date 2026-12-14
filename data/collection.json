@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-13T13:53:38.038Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-14T04:50:18.901Z",
   "lastPull": {
-    "id": 219,
-    "name": "magcargo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/219.png",
+    "id": 372,
+    "name": "shelgon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
     "types": [
-      "fire",
-      "rock"
+      "dragon"
     ],
-    "totalStats": 430,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-13T13:53:38.038Z"
+    "pulledAt": "2026-12-14T04:50:18.901Z"
   },
   "pulls": [
+    {
+      "id": 372,
+      "name": "shelgon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-14T04:50:18.901Z"
+    },
     {
       "id": 219,
       "name": "magcargo",
@@ -118,18 +128,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-08T20:50:07.234Z"
-    },
-    {
-      "id": 752,
-      "name": "araquanid",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/752.png",
-      "types": [
-        "water",
-        "bug"
-      ],
-      "totalStats": 454,
-      "grade": "R",
-      "pulledAt": "2026-12-08T08:34:25.145Z"
     }
   ],
   "pokemon": {
@@ -2080,10 +2078,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-09-20T20:42:04.323Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T20:42:04.323Z",
-      "lastPulledAt": "2026-09-20T20:42:04.323Z"
+      "lastPulledAt": "2026-12-14T04:50:18.901Z"
     },
     "374": {
       "id": 374,
