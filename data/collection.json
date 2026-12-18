@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-18T07:19:28.842Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-18T14:05:32.084Z",
   "lastPull": {
-    "id": 656,
-    "name": "froakie",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/656.png",
+    "id": 1017,
+    "name": "ogerpon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png",
     "types": [
-      "water"
+      "grass"
     ],
-    "totalStats": 314,
-    "grade": "N",
-    "pulledAt": "2026-12-18T07:19:28.842Z"
+    "totalStats": 550,
+    "grade": "SR",
+    "pulledAt": "2026-12-18T14:05:32.084Z"
   },
   "pulls": [
+    {
+      "id": 1017,
+      "name": "ogerpon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 550,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T14:05:32.084Z"
+    },
     {
       "id": 656,
       "name": "froakie",
@@ -116,17 +127,6 @@
       "totalStats": 430,
       "grade": "R",
       "pulledAt": "2026-12-16T07:39:41.255Z"
-    },
-    {
-      "id": 424,
-      "name": "ambipom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/424.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 482,
-      "grade": "R",
-      "pulledAt": "2026-12-15T15:58:28.409Z"
     }
   ],
   "pokemon": {
@@ -5206,6 +5206,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T17:39:31.354Z",
       "lastPulledAt": "2026-10-10T17:39:31.354Z"
+    },
+    "1017": {
+      "id": 1017,
+      "name": "ogerpon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 550,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T14:05:32.084Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T14:05:32.084Z",
+      "lastPulledAt": "2026-12-18T14:05:32.084Z"
     },
     "1018": {
       "id": 1018,
