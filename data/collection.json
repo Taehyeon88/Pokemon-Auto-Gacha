@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-18T18:50:26.315Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-18T22:38:43.173Z",
   "lastPull": {
-    "id": 481,
-    "name": "mesprit",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/481.png",
+    "id": 738,
+    "name": "vikavolt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png",
     "types": [
-      "psychic"
+      "bug",
+      "electric"
     ],
-    "totalStats": 580,
+    "totalStats": 500,
     "grade": "SR",
-    "pulledAt": "2026-12-18T18:50:26.315Z"
+    "pulledAt": "2026-12-18T22:38:43.173Z"
   },
   "pulls": [
+    {
+      "id": 738,
+      "name": "vikavolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png",
+      "types": [
+        "bug",
+        "electric"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:38:43.173Z"
+    },
     {
       "id": 481,
       "name": "mesprit",
@@ -116,17 +129,6 @@
       "totalStats": 450,
       "grade": "R",
       "pulledAt": "2026-12-17T00:29:55.266Z"
-    },
-    {
-      "id": 420,
-      "name": "cherubi",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/420.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 275,
-      "grade": "N",
-      "pulledAt": "2026-12-16T18:23:32.397Z"
     }
   ],
   "pokemon": {
@@ -3983,6 +3985,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T13:38:54.857Z",
       "lastPulledAt": "2026-09-30T13:38:54.857Z"
+    },
+    "738": {
+      "id": 738,
+      "name": "vikavolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png",
+      "types": [
+        "bug",
+        "electric"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-18T22:38:43.173Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T22:38:43.173Z",
+      "lastPulledAt": "2026-12-18T22:38:43.173Z"
     },
     "739": {
       "id": 739,
