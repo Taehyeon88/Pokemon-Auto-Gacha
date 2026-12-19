@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-19T13:09:28.920Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-19T17:36:55.144Z",
   "lastPull": {
-    "id": 729,
-    "name": "brionne",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/729.png",
+    "id": 455,
+    "name": "carnivine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
     "types": [
-      "water"
+      "grass"
     ],
-    "totalStats": 420,
+    "totalStats": 454,
     "grade": "R",
-    "pulledAt": "2026-12-19T13:09:28.920Z"
+    "pulledAt": "2026-12-19T17:36:55.144Z"
   },
   "pulls": [
+    {
+      "id": 455,
+      "name": "carnivine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-19T17:36:55.144Z"
+    },
     {
       "id": 729,
       "name": "brionne",
@@ -116,18 +127,6 @@
       "totalStats": 490,
       "grade": "R",
       "pulledAt": "2026-12-17T22:33:26.251Z"
-    },
-    {
-      "id": 373,
-      "name": "salamence",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
-      "types": [
-        "dragon",
-        "flying"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-17T18:41:06.645Z"
     }
   ],
   "pokemon": {
@@ -2437,6 +2436,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-05T02:04:23.548Z",
       "lastPulledAt": "2026-11-05T02:04:23.548Z"
+    },
+    "455": {
+      "id": 455,
+      "name": "carnivine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 454,
+      "grade": "R",
+      "pulledAt": "2026-12-19T17:36:55.144Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T17:36:55.144Z",
+      "lastPulledAt": "2026-12-19T17:36:55.144Z"
     },
     "456": {
       "id": 456,
