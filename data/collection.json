@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-18T22:38:43.173Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-19T01:41:00.472Z",
   "lastPull": {
-    "id": 738,
-    "name": "vikavolt",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/738.png",
+    "id": 585,
+    "name": "deerling",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
     "types": [
-      "bug",
-      "electric"
+      "normal",
+      "grass"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-18T22:38:43.173Z"
+    "totalStats": 335,
+    "grade": "N",
+    "pulledAt": "2026-12-19T01:41:00.472Z"
   },
   "pulls": [
+    {
+      "id": 585,
+      "name": "deerling",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+      "types": [
+        "normal",
+        "grass"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-19T01:41:00.472Z"
+    },
     {
       "id": 738,
       "name": "vikavolt",
@@ -118,17 +130,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-17T06:28:48.512Z"
-    },
-    {
-      "id": 28,
-      "name": "sandslash",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/28.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 450,
-      "grade": "R",
-      "pulledAt": "2026-12-17T00:29:55.266Z"
     }
   ],
   "pokemon": {
@@ -3162,6 +3163,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T02:53:23.214Z",
       "lastPulledAt": "2026-11-25T02:34:38.135Z"
+    },
+    "585": {
+      "id": 585,
+      "name": "deerling",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+      "types": [
+        "normal",
+        "grass"
+      ],
+      "totalStats": 335,
+      "grade": "N",
+      "pulledAt": "2026-12-19T01:41:00.472Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T01:41:00.472Z",
+      "lastPulledAt": "2026-12-19T01:41:00.472Z"
     },
     "588": {
       "id": 588,
