@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 407,
-  "updatedAt": "2026-12-19T17:36:55.144Z",
+  "totalPulls": 408,
+  "updatedAt": "2026-12-19T20:31:09.624Z",
   "lastPull": {
-    "id": 455,
-    "name": "carnivine",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/455.png",
+    "id": 837,
+    "name": "rolycoly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png",
     "types": [
-      "grass"
+      "rock"
     ],
-    "totalStats": 454,
-    "grade": "R",
-    "pulledAt": "2026-12-19T17:36:55.144Z"
+    "totalStats": 240,
+    "grade": "N",
+    "pulledAt": "2026-12-19T20:31:09.624Z"
   },
   "pulls": [
+    {
+      "id": 837,
+      "name": "rolycoly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-19T20:31:09.624Z"
+    },
     {
       "id": 455,
       "name": "carnivine",
@@ -115,18 +126,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-18T01:43:52.132Z"
-    },
-    {
-      "id": 45,
-      "name": "vileplume",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/45.png",
-      "types": [
-        "grass",
-        "poison"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-17T22:33:26.251Z"
     }
   ],
   "pokemon": {
@@ -4529,6 +4528,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T22:43:44.964Z",
       "lastPulledAt": "2026-09-20T22:43:44.964Z"
+    },
+    "837": {
+      "id": 837,
+      "name": "rolycoly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-19T20:31:09.624Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T20:31:09.624Z",
+      "lastPulledAt": "2026-12-19T20:31:09.624Z"
     },
     "839": {
       "id": 839,
