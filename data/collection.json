@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 404,
-  "updatedAt": "2026-12-19T01:41:00.472Z",
+  "totalPulls": 405,
+  "updatedAt": "2026-12-19T07:00:46.459Z",
   "lastPull": {
-    "id": 585,
-    "name": "deerling",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/585.png",
+    "id": 895,
+    "name": "regidrago",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
     "types": [
-      "normal",
-      "grass"
+      "dragon"
     ],
-    "totalStats": 335,
-    "grade": "N",
-    "pulledAt": "2026-12-19T01:41:00.472Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T07:00:46.459Z"
   },
   "pulls": [
+    {
+      "id": 895,
+      "name": "regidrago",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T07:00:46.459Z"
+    },
     {
       "id": 585,
       "name": "deerling",
@@ -118,18 +128,6 @@
       "totalStats": 365,
       "grade": "N",
       "pulledAt": "2026-12-17T13:40:43.862Z"
-    },
-    {
-      "id": 122,
-      "name": "mr-mime",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/122.png",
-      "types": [
-        "psychic",
-        "fairy"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-17T06:28:48.512Z"
     }
   ],
   "pokemon": {
@@ -4720,6 +4718,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-31T01:44:59.980Z",
       "lastPulledAt": "2026-10-31T01:44:59.980Z"
+    },
+    "895": {
+      "id": 895,
+      "name": "regidrago",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/895.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T07:00:46.459Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T07:00:46.459Z",
+      "lastPulledAt": "2026-12-19T07:00:46.459Z"
     },
     "899": {
       "id": 899,
